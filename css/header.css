@@ -140,8 +140,8 @@
   }
 
   .menu-btn {
-    width: 5.2rem;
-    height: 5.2rem;
+    width: 5rem;
+    height: 5rem;
     background-color: #3a3535;
     box-shadow: var(--sd-btn);
     display: flex;
@@ -156,7 +156,7 @@
 
   .play-btn {
     width: 24rem;
-    height: 5.2rem;
+    height: 5rem;
     font-size: 2rem;
   }
 
@@ -168,15 +168,15 @@
 /* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
 @media (max-width: 767px) {
   .header {
-    height: 5.8rem;
-    /* 58px */
+    height: 6rem;
+    /* 60px */
     padding: 0 2rem;
     /* 20px */
   }
 
   .logo img {
-    width: 13.9rem;
-    /* 139px */
+    width: 14rem;
+    /* 140px */
   }
 
   .header-right {

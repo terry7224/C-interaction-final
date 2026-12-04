@@ -1,0 +1,130 @@
+/* =========================================
+   intro.css : frame2-intro-image, frame3-intro
+   ========================================= */
+
+
+/* ---------- frame2 인트로 이미지 ---------- */
+.intro-image {
+  position: relative;
+  /* 제목 이미지 위치의 기준 */
+}
+
+/* 배경 그림 */
+.intro-bg {
+  width: 1920px;
+  /* 화면이 좁으면 common.css의 max-width: 100% 때문에 화면에 맞게 줄어듦 */
+}
+
+/* 마크 디멘션즈 로고 */
+.intro-logo {
+  width: 50%;
+  position: absolute;
+  top: 3.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  /* 가운데 정렬 */
+}
+
+
+/* ---------- frame3 소개 문구 ---------- */
+.intro {
+  padding: 58px 20px;
+  background-color: #2e2828;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+  position: relative;
+  /* 픽셀 경계 위치의 기준 */
+  z-index: 8;
+  /* 위아래 섹션보다 위에 그려서 픽셀 경계가 보이게 */
+}
+
+/* 위쪽 픽셀 경계 (인트로 이미지 아래쪽에 겹침) */
+.portal-top {
+  width: 1920px;
+  position: absolute;
+  bottom: 100%;
+  /* 소개 문구 영역 바로 위에 붙음 */
+  left: 0;
+}
+
+/* 아래쪽 픽셀 경계 (다음 섹션 위쪽에 겹침) */
+.portal-bottom {
+  width: 1920px;
+  position: absolute;
+  top: 100%;
+  /* 소개 문구 영역 바로 아래에 붙음 */
+  left: 0;
+}
+
+/* 만들고, 탐험하고, 살아남기 */
+.intro-title {
+  font-family: var(--font-pixel);
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 60px;
+  letter-spacing: -1px;
+  /* -2% */
+}
+
+/* 본문 text1 */
+.intro-text {
+  font-weight: 300;
+  max-width: 1194px;
+  font-size: 28px;
+  line-height: 42px;
+  letter-spacing: -0.8px;
+  /* -3% */
+}
+
+
+/* =========================================
+   반응형 (rem)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px) */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .intro {
+    padding: 5rem 4rem;
+    gap: 4rem;
+  }
+
+  .intro-title {
+    font-size: 4.4rem;
+    line-height: 5.6rem;
+    letter-spacing: -0.09rem;
+  }
+
+  .intro-text {
+    font-size: 2.6rem;
+    line-height: 4rem;
+    letter-spacing: -0.08rem;
+  }
+}
+
+/* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
+@media (max-width: 767px) {
+  .intro-logo {
+    width: 24rem;
+    top: 3rem;
+  }
+
+  .intro {
+    padding: 2.6rem 2rem;
+    gap: 3rem;
+  }
+
+  .intro-title {
+    font-size: 2.4rem;
+    line-height: 2.8rem;
+    letter-spacing: -0.05rem;
+  }
+
+  .intro-text {
+    font-size: 1.4rem;
+    line-height: 2rem;
+    letter-spacing: -0.04rem;
+  }
+}
