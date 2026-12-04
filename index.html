@@ -1,70 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MINECRAFT - 4개의 차원</title>
+  <title>MINECRAFT - 4개의 차원으로</title>
 
-  <!-- 폰트: Noto Sans KR (피그마의 Noto Sans 한글 버전) -->
+  <!-- 폰트 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/galmuri.css">
 
-  <link rel="stylesheet" href="style.css">
+  <!-- CSS (역할별로 나눔) -->
+  <link rel="stylesheet" href="css/common.css"> <!-- 공통: 크기 기준, 변수, 리셋 -->
+  <link rel="stylesheet" href="css/header.css"> <!-- 헤더 -->
 </head>
+
 <body>
 
-  <!-- ========== 헤더 ========== -->
+  <!-- ======================== frame1 헤더 ================== -->
   <header class="header">
     <!-- 로고 -->
     <h1 class="logo">
-      <a href="#">
-        <img src="images/logo.svg" alt="MINECRAFT">
-      </a>
+      <a href="https://www.minecraft.net/ko-kr" target="_blank"><img src="images/header/logo.svg" alt="마인크래프트 로고"></a>
     </h1>
 
     <div class="header-right">
-      <!-- 주 메뉴 -->
-      <nav class="gnb" aria-label="주 메뉴">
-        <ul class="gnb-list">
-          <li>
-            <a href="#" class="gnb-btn">
-              게임
-              <img src="images/icons/chevron-down.svg" alt="" class="gnb-icon">
-            </a>
-          </li>
-          <li>
-            <a href="#" class="gnb-btn">
-              쇼핑하기
-              <img src="images/icons/chevron-down.svg" alt="" class="gnb-icon">
-            </a>
-          </li>
-          <li>
-            <a href="#" class="gnb-btn">
-              커뮤니티
-              <img src="images/icons/chevron-down.svg" alt="" class="gnb-icon">
-            </a>
-          </li>
-          <li>
-            <a href="#" class="gnb-btn">
-              고객 센터
-              <img src="images/icons/chevron-down.svg" alt="" class="gnb-icon">
-            </a>
-          </li>
+      <!-- 피씨 메뉴 4개 (모바일 숨김) -->
+      <nav class="nav">
+        <ul>
+          <li><a href="#" class="nav-btn">게임 <img src="images/icons/arrow-down.svg" alt="아래 화살표"></a></li>
+          <li><a href="#" class="nav-btn">쇼핑하기 <img src="images/icons/arrow-down.svg" alt="아래 화살표"></a></li>
+          <li><a href="#" class="nav-btn">커뮤니티 <img src="images/icons/arrow-down.svg" alt="아래 화살표"></a></li>
+          <li><a href="#" class="nav-btn">고객 센터 <img src="images/icons/arrow-down.svg" alt="아래 화살표"></a></li>
         </ul>
       </nav>
 
-      <!-- 바로 게임하기 버튼 -->
-      <a href="#" class="btn-play">
-        바로 게임하기
-        <img src="images/icons/chevron-right.svg" alt="" class="btn-play-icon">
+      <!-- 모바일 메뉴 버튼 (피씨 숨김) -->
+      <a href="#" class="menu-btn"><img src="images/icons/menu.svg" alt="메뉴"></a>
+
+      <!-- 바로 게임하기 (모바일에서는 "게임하기") -->
+      <a href="#" class="play-btn">
+        <span><span class="pc-only">바로 </span>게임하기</span>
+        <img src="images/icons/arrow-right.svg" alt="오른쪽 화살표">
       </a>
     </div>
   </header>
 
+
   <main>
-    <!-- 다음 섹션(히어로)부터 여기에 이어서 작성 -->
+    <!-- frame2 인트로 이미지 -->
+    <!-- frame3 소개 문구 -->
+    <!-- frame4 오버월드 -->
+    <!-- frame5 네더 -->
+    <!-- frame6~7 엔드 -->
+    <!-- frame8~9 시프트 -->
+    <!-- frame10 구매하기 -->
   </main>
 
+  <!-- frame11 푸터 -->
+
 </body>
+
 </html>

@@ -1,0 +1,224 @@
+/* =========================================
+   header.css : frame1-header
+   ========================================= */
+
+.header {
+  height: 110px;
+  padding: 0 62px;
+  background-color: #2e2828;
+  box-shadow: var(--sd-menu);
+  display: flex;
+  justify-content: space-between;
+  /* 로고 왼쪽, 버튼들 오른쪽 */
+  align-items: center;
+  position: relative;
+  /* 스크롤하면 같이 올라감 */
+  z-index: 10;
+  /* 아래 섹션보다 위에 그려서 그림자가 보이게 */
+}
+
+/* 로고 */
+.logo img {
+  width: 300px;
+}
+
+/* 오른쪽 묶음 (메뉴 + 버튼) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* PC 메뉴 4개 */
+.nav ul {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-btn {
+  width: 139px;
+  height: 50px;
+  background-color: #3a3535;
+  box-shadow: var(--sd-btn);
+  font-size: 18px;
+  /* PC/btn2 */
+  line-height: 20px;
+  letter-spacing: -0.9px;
+  /* -5% */
+  white-space: nowrap;
+  display: flex;
+  /* 글자와 아이콘 가로 정렬 */
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.nav-btn img {
+  width: 22px;
+  transition: transform 0.2s;
+}
+
+/* ---------- 모바일 메뉴 버튼 (피씨에서는 숨김) ---------- */
+.menu-btn {
+  display: none;
+}
+
+/*  바로 게임하기 버튼  */
+.play-btn {
+  width: 289px;
+  height: 61px;
+  background-color: #3b8526;
+  box-shadow: var(--sd-btn);
+  font-size: 24px;
+  /* PC/btn1 */
+  line-height: 30px;
+  letter-spacing: -1.2px;
+  /* -5% */
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.play-btn img {
+  width: 24px;
+  transition: transform 0.2s;
+}
+
+/* ---------- 마우스 효과 ---------- */
+.nav-btn:hover,
+.menu-btn:hover {
+  background-color: #4d4646;
+}
+
+.nav-btn:hover img {
+  transform: translateY(3px);
+  /* 아래 화살표가 살짝 내려감 */
+}
+
+.play-btn:hover {
+  background-color: #4aa02f;
+}
+
+.play-btn:hover img {
+  transform: translateX(4px);
+  /* 오른쪽 화살표가 살짝 밀림 */
+}
+
+/* 클릭하면 눌리는 느낌 */
+.nav-btn:active,
+.menu-btn:active,
+.play-btn:active {
+  transform: translateY(4px);
+}
+
+
+/* =========================================
+   반응형 (rem, %)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px): 메뉴 4개 → 메뉴 버튼(≡)으로, 크기를 조금 작게 */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .header {
+    height: 9rem;
+    padding: 0 4rem;
+  }
+
+  .logo img {
+    width: 24rem;
+  }
+
+  .header-right {
+    gap: 1rem;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu-btn {
+    width: 5.2rem;
+    height: 5.2rem;
+    background-color: #3a3535;
+    box-shadow: var(--sd-btn);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .menu-btn img {
+    width: 2.2rem;
+  }
+
+  .play-btn {
+    width: 24rem;
+    height: 5.2rem;
+    font-size: 2rem;
+  }
+
+  .play-btn img {
+    width: 2rem;
+  }
+}
+
+/* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
+@media (max-width: 767px) {
+  .header {
+    height: 5.8rem;
+    /* 58px */
+    padding: 0 2rem;
+    /* 20px */
+  }
+
+  .logo img {
+    width: 13.9rem;
+    /* 139px */
+  }
+
+  .header-right {
+    gap: 1rem;
+    /* 10px */
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu-btn {
+    width: 2.6rem;
+    /* 26px */
+    height: 2.6rem;
+    background-color: #3a3535;
+    box-shadow: var(--sd-btn);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .menu-btn img {
+    width: 1.2rem;
+    /* 12px */
+  }
+
+  .play-btn {
+    width: 7.6rem;
+    /* 76px */
+    height: 3rem;
+    /* 30px */
+    font-size: 1.2rem;
+    /* MO/btn1 12px */
+    line-height: 1.4rem;
+    letter-spacing: -0.06rem;
+    gap: 0.3rem;
+  }
+
+  .play-btn img {
+    width: 1rem;
+    /* 10px */
+  }
+}
