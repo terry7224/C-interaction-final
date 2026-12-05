@@ -225,7 +225,8 @@
   }
 
   .activity {
-    padding: 8rem 0;
+    padding: 8rem 0 18rem;
+    /* 아래 여백을 늘려서 네더와의 거리를 넓힘 */
     background-color: #7b7b7b;
     /* 긴 배경 아래로 남는 곳은 돌 색으로 */
   }

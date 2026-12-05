@@ -1,0 +1,285 @@
+/* =========================================
+   nether.css : frame5-nether
+   - PC 값은 피그마 PC 값 × 0.8
+   ========================================= */
+
+
+/* ---------- 섹션 전체 ---------- */
+.nether {
+  margin-top: -96px;
+  /* 위쪽 픽셀 경계가 오버월드 아래에 겹치게 */
+  padding: 287px 0 329px;
+  position: relative;
+  /* 배경, 요새 이미지 위치의 기준 */
+  z-index: 3;
+  /* 오버월드보다 위에 그려서 겹친 부분을 덮음 */
+  overflow: hidden;
+  /* 배경이 넘치면 잘라냄 */
+}
+
+/* 네더 배경: 섹션을 항상 꽉 채움 */
+.nether-bg {
+  min-width: 100%;
+  min-height: 100%;
+  max-width: none;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+/* ---------- 위: 사진 상자 + 네더 소개 ---------- */
+.nether-top {
+  width: 1196px;
+  max-width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  /* 배경보다 위에 보이게 */
+}
+
+/* 어두운 사진 상자 */
+.nether-box {
+  width: 593px;
+  height: 560px;
+  background-color: #2e2828;
+  box-shadow: var(--sd-object);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 46px;
+}
+
+/* 좌우 회색 화살표 버튼 */
+.nether-arrow {
+  width: 32px;
+  height: 80px;
+  background-color: #b1b1b1;
+  box-shadow: var(--sd-btn);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.nether-arrow img {
+  width: 27px;
+}
+
+/* 사진 2장 */
+.nether-photos {
+  width: 352px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.nether-photos img {
+  width: 100%;
+  box-shadow: var(--sd-object);
+}
+
+/* 모바일 아래 화살표 버튼 (PC에서는 숨김) */
+.nether-more {
+  display: none;
+}
+
+/* 네더 소개 글 */
+.nether-text {
+  width: 472px;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* THE NETHER */
+.nether-title {
+  font-family: var(--font-pixel);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 58px;
+  letter-spacing: 1.4px;
+}
+
+.nether-desc {
+  font-size: 19px;
+  line-height: 29px;
+  letter-spacing: -1px;
+}
+
+
+/* ---------- 아래: 설명 두 덩어리 + 요새 ---------- */
+.nether-bottom {
+  width: 714px;
+  margin: 298px 0 0 48px;
+  color: #ffffff;
+  font-size: 19px;
+  line-height: 29px;
+  letter-spacing: -1px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 202px;
+  position: relative;
+  z-index: 1;
+  /* 요새 이미지보다 위에 보이게 */
+}
+
+/* 네더 요새 (오른쪽 아래) */
+.nether-fortress {
+  width: 827px;
+  position: absolute;
+  right: 0;
+  bottom: 108px;
+}
+
+
+/* ---------- 마우스 효과 ---------- */
+.nether-arrow:hover,
+.nether-more:hover {
+  background-color: #cfcfcf;
+}
+
+.nether-arrow:active,
+.nether-more:active {
+  transform: translateY(4px);
+  /* 눌리는 느낌 */
+}
+
+
+/* =========================================
+   반응형 (rem)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px): 소개 글 → 사진 상자 순서로 세로로 쌓기 */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .nether {
+    padding: 28rem 0 30rem;
+  }
+
+  .nether-top {
+    flex-direction: column-reverse;
+    /* 소개 글이 위, 사진 상자가 아래 */
+    gap: 12rem;
+  }
+
+  .nether-box {
+    width: 59rem;
+    max-width: 100%;
+    height: 56rem;
+  }
+
+  .nether-text {
+    width: 60rem;
+    max-width: 100%;
+  }
+
+  .nether-bottom {
+    width: 70rem;
+    max-width: 90%;
+    margin: 18rem auto 0;
+    font-size: 1.8rem;
+    line-height: 2.8rem;
+    letter-spacing: -0.09rem;
+    gap: 10rem;
+  }
+
+  .nether-fortress {
+    width: 60rem;
+    bottom: 0;
+  }
+}
+
+/* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
+@media (max-width: 767px) {
+  .nether {
+    margin-top: -9rem;
+    padding: 22rem 0 26rem;
+    /* 아래 여백을 6rem 줄여서, 글을 내린 만큼 요새 위치는 그대로 */
+  }
+
+  .nether-top {
+    flex-direction: column-reverse;
+    /* 소개 글이 위, 사진 상자가 아래 */
+    gap: 13.8rem;
+  }
+
+  /* 사진 상자: 화살표 숨기고 사진을 세로로, 아래 화살표 버튼 */
+  .nether-box {
+    width: 30rem;
+    max-width: 78%;
+    height: auto;
+    padding: 2.8rem 3.6rem 3rem;
+    flex-direction: column;
+    gap: 2.9rem;
+  }
+
+  .nether-arrow {
+    display: none;
+  }
+
+  .nether-photos {
+    width: 100%;
+    gap: 1.6rem;
+  }
+
+  .nether-more {
+    width: 8.2rem;
+    height: 2.9rem;
+    background-color: #b1b1b1;
+    box-shadow: var(--sd-btn);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .nether-more img {
+    width: 2.4rem;
+  }
+
+  /* 소개 글 */
+  .nether-text {
+    width: 100%;
+    gap: 2.2rem;
+  }
+
+  .nether-title {
+    font-size: 2.4rem;
+    line-height: 2.8rem;
+    letter-spacing: 0.05rem;
+  }
+
+  .nether-desc {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    letter-spacing: -0.05rem;
+  }
+
+  /* 아래 설명 */
+  .nether-bottom {
+    width: 100%;
+    margin: 13.8rem 0 0;
+    /* 사진 상자와 글 사이 여백 (6rem 더 내림) */
+    padding: 0 2rem;
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    letter-spacing: -0.05rem;
+    gap: 7.9rem;
+  }
+
+  /* 요새: 크게 키워서 아래쪽에 */
+  .nether-fortress {
+    width: 110%;
+    max-width: none;
+    right: auto;
+    left: -10%;
+    bottom: 0;
+  }
+}
