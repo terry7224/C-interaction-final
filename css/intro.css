@@ -28,13 +28,13 @@
 
 /* ---------- frame3 소개 문구 ---------- */
 .intro {
-  padding: 58px 20px;
+  padding: 46px 20px;
   background-color: #2e2828;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 56px;
+  gap: 45px;
   position: relative;
   /* 픽셀 경계 위치의 기준 */
   z-index: 8;
@@ -87,8 +87,8 @@
 /* 태블릿 (768px ~ 1365px) */
 @media (min-width: 768px) and (max-width: 1365px) {
   .intro {
-    padding: 5rem 4rem;
-    gap: 4rem;
+    padding: 4rem 3.2rem;
+    gap: 3.2rem;
   }
 
   .intro-title {

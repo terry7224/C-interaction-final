@@ -1,0 +1,441 @@
+/* =========================================
+   overworld.css : frame4-overworld
+   1. 오버월드 소개 (그림 + 글)
+   2. 오버월드에서 할 수 있는 일 (흰 상자 + 카드)
+   ========================================= */
+
+
+/* ---------- 1. 오버월드 소개 ---------- */
+.overworld-image {
+  position: relative;
+  /* 글 위치의 기준 */
+}
+
+/* 배경 그림 */
+.overworld-bg {
+  width: 1920px;
+}
+
+/* 제목 + 본문 묶음 */
+.overworld-text {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  position: absolute;
+  left: 62px;
+  right: 62px;
+  /* 양옆 여백 안에서만 글이 놓임 → 화면이 좁아지면 글이 줄바꿈됨 */
+  bottom: 17%;
+  /* 그림 아래쪽에서 조금 위 (그림이 줄어도 같이 따라감) */
+}
+
+/* 오버월드 제목 */
+.overworld-title {
+  font-family: var(--font-pixel);
+  font-size: 58px;
+  /* PC/h1_en */
+  font-weight: 400;
+  line-height: 72px;
+  letter-spacing: 1.7px;
+  /* +3% */
+}
+
+/* 오버월드 본문 text1 */
+.overworld-info {
+  max-width: 892px;
+  font-size: 24px;
+  /* PC/text1 */
+  line-height: 36px;
+  letter-spacing: -1.2px;
+  /* -5% */
+}
+
+
+/* ---------- 2. 오버월드에서 할 수 있는 일 ---------- */
+.activity {
+  margin-top: -45px;
+  /* 위 그림 아래쪽에 살짝 겹치게 */
+  padding: 272px 0 308px;
+  /* 흰 상자 위아래 여백 (피그마 위치 그대로) */
+  position: relative;
+  /* 흙·돌 배경 위치의 기준 */
+  overflow: hidden;
+  /* 배경이 화면보다 넓으면 양옆을 잘라서 가로 스크롤이 안 생기게 */
+}
+
+/* 흙·돌 배경: 영역 높이에 맞추고 가운데 정렬 (넘치는 양옆은 잘림) */
+.activity-bg {
+  max-width: none;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 태블릿·모바일용 긴 배경 (PC에서는 숨김) */
+.activity-bg-long {
+  display: none;
+}
+
+/* 흰 상자 */
+.activity-box {
+  width: 1260px;
+  max-width: 90%;
+  /* 화면이 좁으면 화면의 90%까지만 */
+  margin: 0 auto;
+  /* 가운데 정렬 */
+  padding: 89px 43px;
+  background-color: #f3f3f3;
+  box-shadow: var(--sd-object);
+  display: flex;
+  justify-content: center;
+  /* 왼쪽 화살표 / 내용 / 오른쪽 화살표를 가운데로 모음 */
+  align-items: center;
+  gap: 60px;
+  /* 화살표와 카드 목록 사이 간격 */
+  position: relative;
+  /* 배경보다 위에 보이게 */
+}
+
+/* 좌우 화살표 버튼 */
+.arrow-btn {
+  width: 52px;
+  height: 150px;
+  background-color: #3b8526;
+  box-shadow: var(--sd-btn);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.arrow-btn img {
+  width: 40px;
+}
+
+/* 제목 + 카드 묶음 */
+.activity-content {
+  width: 944px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+/* 오버월드에서 할 수 있는 일 */
+.activity-title {
+  color: #000000;
+  font-family: var(--font-pixel);
+  font-size: 46px;
+  /* PC/h2 */
+  font-weight: 400;
+  line-height: 58px;
+}
+
+/* 카드 3개 */
+.card-list {
+  display: flex;
+  gap: 11px;
+}
+
+/* 카드 하나 */
+.card {
+  width: 290px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* 카드 사진 */
+.card img {
+  width: 262px;
+  height: 172px;
+  box-shadow: var(--sd-object);
+}
+
+/* 카드 글 */
+.card-text {
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-text h4 {
+  font-size: 28px;
+  /* PC/h4 */
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: -1.4px;
+  /* -5% */
+}
+
+.card-text p {
+  font-size: 18px;
+  /* PC/text2 */
+  line-height: 30px;
+  letter-spacing: -0.7px;
+  /* -4% */
+}
+
+/* 모바일 아래 화살표 버튼 (PC에서는 숨김) */
+.more-btn {
+  display: none;
+}
+
+/* ---------- 마우스 효과 ---------- */
+.arrow-btn:hover,
+.more-btn:hover {
+  background-color: #4aa02f;
+}
+
+.arrow-btn:active,
+.more-btn:active {
+  transform: translateY(4px);
+  /* 눌리는 느낌 */
+}
+
+
+/* =========================================
+   반응형 (rem)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px) */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .overworld-text {
+    gap: 2.4rem;
+    left: 4rem;
+    right: 4rem;
+    bottom: 12%;
+  }
+
+  .overworld-title {
+    font-size: 4.4rem;
+    line-height: 5.6rem;
+    letter-spacing: 0.13rem;
+  }
+
+  .overworld-info {
+    max-width: 70rem;
+    font-size: 2rem;
+    line-height: 3.2rem;
+    letter-spacing: -0.1rem;
+  }
+
+  .activity {
+    padding: 8rem 0;
+    background-color: #7b7b7b;
+    /* 긴 배경 아래로 남는 곳은 돌 색으로 */
+  }
+
+  /* 확대된 PC 배경 대신, 긴 배경 전체를 화면 폭에 맞춰 줄여서 보여줌 */
+  .activity-bg {
+    display: none;
+  }
+
+  .activity-bg-long {
+    width: 100%;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .activity-box {
+    max-width: 80%;
+    /* 화면의 80%만 써서 양옆에 배경이 더 보이게 */
+    padding: 6rem 4rem;
+    justify-content: center;
+  }
+
+  .arrow-btn {
+    display: none;
+  }
+
+  .activity-content {
+    width: 100%;
+    gap: 4rem;
+  }
+
+  .activity-title {
+    font-size: 3.6rem;
+    line-height: 4.6rem;
+  }
+
+  .card-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem 1.1rem;
+  }
+
+  .card-text h4 {
+    font-size: 2.4rem;
+    line-height: 3.2rem;
+    letter-spacing: -0.12rem;
+  }
+
+  .card-text p {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    letter-spacing: -0.06rem;
+  }
+
+  .more-btn {
+    width: 10rem;
+    height: 3.3rem;
+    background-color: #3b8526;
+    box-shadow: var(--sd-btn);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .more-btn img {
+    width: 3rem;
+  }
+}
+
+/* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
+@media (max-width: 767px) {
+
+  /* 오버월드 소개 */
+  .overworld-image {
+    overflow: hidden;
+    /* 화면 밖으로 넘친 그림 양옆을 잘라냄 */
+  }
+
+  .overworld-bg {
+    width: 150%;
+    max-width: none;
+    margin-left: -25%;
+    /* 화면 폭의 1.5배로 키우고 가운데 부분만 보이게 → 어떤 폭에서도 화면을 꽉 채움 */
+  }
+
+  .overworld-text {
+    gap: 2.2rem;
+    left: 2rem;
+    right: 2rem;
+    /* 화면 폭에 맞춰 글 상자가 줄어듦 */
+    bottom: 2.6rem;
+  }
+
+  .overworld-title {
+    font-size: 2.4rem;
+    /* MO/h1_en */
+    line-height: 2.8rem;
+    letter-spacing: 0.05rem;
+  }
+
+  .overworld-info {
+    max-width: 50rem;
+    /* 최대 500px까지만 넓어짐 */
+    font-size: 1.4rem;
+    /* MO/text1 */
+    line-height: 1.8rem;
+    letter-spacing: -0.07rem;
+  }
+
+  /* 할 수 있는 일 */
+  .activity {
+    margin-top: 0;
+    padding: 6rem 0 10rem;
+    background-color: #7b7b7b;
+    /* 긴 배경 아래로 남는 곳은 돌 색으로 */
+    overflow: hidden;
+    /* 확대한 배경의 양옆이 화면 밖으로 나가지 않게 잘라냄 */
+  }
+
+  .activity-bg {
+    display: none;
+  }
+
+  .activity-bg-long {
+    width: 160%;
+    max-width: none;
+    /* 피그마 MO처럼 1.6배로 확대 (629px ÷ 390px) */
+    display: block;
+    position: absolute;
+    top: 0;
+    left: -30%;
+    /* 확대한 만큼 왼쪽으로 당겨서 가운데 부분이 보이게 */
+  }
+
+  /* 흰 상자: 태블릿과 같은 모양 그대로, 크기만 조금 작게 */
+  .activity-box {
+    width: 36rem;
+    /* 넓은 휴대폰에서도 최대 360px까지만 */
+    max-width: 76%;
+    /* 피그마 MO 비율 (흰 상자 297px ÷ 화면 390px) */
+    padding: 3rem 1rem;
+    /* 상자 안쪽 여백을 줄여서 카드가 상자를 더 채우게 */
+    justify-content: center;
+  }
+
+  .arrow-btn {
+    display: none;
+  }
+
+  .activity-content {
+    width: 100%;
+    gap: 3rem;
+  }
+
+  .activity-title {
+    font-size: 2rem;
+    line-height: 2.8rem;
+    text-align: center;
+  }
+
+  /* 카드: 태블릿처럼 줄바꿈 → 폭이 좁으면 하나씩 아래로 떨어짐 */
+  .card-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem 1.1rem;
+  }
+
+  .card {
+    width: 84%;
+    /* 흰 상자 폭의 90% → 상자가 줄어들면 카드(사진 + 글)도 같이 줄어듦 */
+    padding: 0.6rem;
+    gap: 2rem;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-text {
+    gap: 1rem;
+  }
+
+  .card-text h4 {
+    font-size: 2rem;
+    line-height: 2.8rem;
+    letter-spacing: -0.1rem;
+  }
+
+  .card-text p {
+    font-size: 1.4rem;
+    line-height: 2.2rem;
+    letter-spacing: -0.06rem;
+  }
+
+  .more-btn {
+    width: 10rem;
+    height: 3.3rem;
+    background-color: #3b8526;
+    box-shadow: var(--sd-btn);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .more-btn img {
+    width: 3rem;
+  }
+}
