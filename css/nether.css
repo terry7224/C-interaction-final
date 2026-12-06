@@ -1,6 +1,6 @@
 /* =========================================
    nether.css : frame5-nether
-   - PC 값은 피그마 PC 값 × 0.8
+
    ========================================= */
 
 
@@ -19,13 +19,13 @@
 
 /* 네더 배경: 섹션을 항상 꽉 채움 */
 .nether-bg {
-  min-width: 100%;
-  min-height: 100%;
-  max-width: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* 비율을 지키면서 섹션을 꽉 채우고, 넘치는 부분은 가운데 기준으로 잘림 */
   position: absolute;
   top: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
 }
 
 
@@ -105,10 +105,14 @@
   font-weight: 400;
   line-height: 58px;
   letter-spacing: 1.4px;
-  text-shadow: var(--sd-text);
+  text-shadow: var(--sd-title);
 }
 
-.nether-desc {
+.nether-info {
+  width: 100%;
+  min-width: 360px;
+  max-width: 450px;
+  /* 위 소개 글과 아래 설명 글 공통: 360px ~ 472px 사이에서 줄바꿈 */
   font-size: 19px;
   font-weight: 300;
   line-height: 29px;
@@ -122,14 +126,11 @@
   width: 714px;
   margin: 298px 0 0 48px;
   color: #ffffff;
-  font-size: 19px;
-  font-weight: 300;
-  line-height: 29px;
-  letter-spacing: -1px;
-  text-shadow: var(--sd-text);
   text-align: center;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  /* 글 박스를 가운데로 */
   gap: 202px;
   position: relative;
   z-index: 1;
@@ -182,11 +183,14 @@
   }
 
   .nether-text {
-    width: 60rem;
-    max-width: 100%;
+    width: 100%;
   }
 
-  .nether-desc {
+  .nether-info {
+    width: 55%;
+    min-width: 40rem;
+    max-width: 60rem;
+    /* 화면 폭의 약 절반 → 40rem ~ 60rem 사이에서 늘고 줄어듦 */
     font-size: 1.6rem;
     line-height: 2.6rem;
     letter-spacing: -0.08rem;
@@ -194,13 +198,9 @@
   }
 
   .nether-bottom {
-    width: 70rem;
-    max-width: 90%;
+    width: 90%;
+    /* 위 소개 글(.nether-top)과 같은 폭 → 글 박스 폭도 같게 */
     margin: 18rem auto 0;
-    font-size: 1.6rem;
-    line-height: 2.6rem;
-    letter-spacing: -0.08rem;
-    /* 태블릿 본문 공통 크기 */
     gap: 10rem;
   }
 
@@ -272,7 +272,11 @@
     letter-spacing: 0.05rem;
   }
 
-  .nether-desc {
+  .nether-info {
+    width: 80%;
+    min-width: 28rem;
+    max-width: 40rem;
+    /* 화면 폭에 따라 28rem ~ 50rem 사이에서 늘고 줄어듦 */
     font-size: 1.4rem;
     line-height: 1.8rem;
     letter-spacing: -0.07rem;
@@ -285,10 +289,6 @@
     margin: 13.8rem 0 0;
     /* 사진 상자와 글 사이 여백 (6rem 더 내림) */
     padding: 0 2rem;
-    font-size: 1.4rem;
-    line-height: 1.8rem;
-    letter-spacing: -0.07rem;
-    /* 모바일 본문 공통 크기 (오버월드와 같음) */
     gap: 7.9rem;
   }
 

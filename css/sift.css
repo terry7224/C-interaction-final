@@ -1,6 +1,5 @@
 /* =========================================
    sift.css : frame8-sift-intro, frame9-sift
-   - PC 값은 피그마 PC 값 × 0.8
    ========================================= */
 
 
@@ -53,7 +52,7 @@
   font-weight: 400;
   line-height: 58px;
   letter-spacing: 1.4px;
-  text-shadow: var(--sd-text);
+  text-shadow: var(--sd-title);
 }
 
 
@@ -71,13 +70,21 @@
 
 /* 설명 두 덩어리 */
 .sift-text {
+  width: 1195px;
+  max-width: 100%;
+  /* 아래 차원문 영역(.sift-portal)과 같은 폭 → 글 박스 폭도 같게 */
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 136px;
 }
 
-.sift-text p,
-.sift-portal p {
+/* 시프트 본문 글 박스 (위 설명 2개 + 차원문 설명 공통) */
+.sift-info {
+  width: 60%;
+  min-width: 500px;
+  max-width: 720px;
+  /* 500px ~ 720px 사이에서 줄바꿈 */
   font-size: 19px;
   font-weight: 300;
   line-height: 29px;
@@ -167,11 +174,19 @@
   }
 
   .sift-text {
+    width: 90%;
+    /* 태블릿 .sift-portal과 같은 폭 */
     gap: 8rem;
   }
 
-  .sift-text p,
-  .sift-portal p,
+  .sift-info {
+    width: 60%;
+    min-width: 44rem;
+    max-width: 64rem;
+    /* 화면 폭에 따라 44rem ~ 64rem 사이에서 늘고 줄어듦 */
+  }
+
+  .sift-info,
   .sift-mob p {
     font-size: 1.6rem;
     line-height: 2.6rem;
@@ -236,11 +251,18 @@
   }
 
   .sift-text {
+    width: 100%;
     gap: 8rem;
   }
 
-  .sift-text p,
-  .sift-portal p,
+  .sift-info {
+    width: 90%;
+    min-width: 28rem;
+    max-width: 40rem;
+    /* 화면 폭에 따라 28rem ~ 40rem 사이에서 늘고 줄어듦 */
+  }
+
+  .sift-info,
   .sift-mob p {
     font-size: 1.4rem;
     line-height: 1.8rem;

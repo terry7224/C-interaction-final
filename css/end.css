@@ -1,7 +1,6 @@
 /* =========================================
    end.css : frame6-end-intro, frame7-end
-   - PC 값은 피그마 PC 값 × 0.8
-   - 글 위치는 배경 그림에 대한 % (그림과 같이 줄어듦)
+  - 글 위치는 배경 그림에 대한 % (그림과 같이 줄어듦)
    ========================================= */
 
 
@@ -52,13 +51,10 @@
 }
 
 /* 엔드 섬 (섬 + 사진 한 장) */
-.island {
-  position: absolute;
-}
-
 /* 오른쪽 섬: 오른쪽 끝에 붙음 */
 .island-right {
   width: 832px;
+  position: absolute;
   top: 405px;
   right: 0;
 }
@@ -66,6 +62,7 @@
 /* 왼쪽 섬: 왼쪽 끝에 붙음 */
 .island-left {
   width: 642px;
+  position: absolute;
   top: 908px;
   left: 0;
 }
@@ -97,6 +94,7 @@
   font-weight: 400;
   line-height: 58px;
   letter-spacing: 1.4px;
+  text-shadow: var(--sd-title);
 }
 
 .end-text2 {
