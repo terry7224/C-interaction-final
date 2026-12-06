@@ -1,0 +1,127 @@
+/* =========================================
+   footer.css : frame11-footer
+   - PC 값은 피그마 PC 값 × 0.8
+   ========================================= */
+
+.footer {
+  padding: 60px 50px;
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* 픽셀 장식 (PC에서는 오른쪽 끝으로) */
+.footer-deco {
+  width: 231px;
+  order: 3;
+  /* HTML에서는 맨 앞이지만 PC 화면에서는 맨 오른쪽에 보이게 */
+}
+
+/* 모장 + 엑스박스 로고 */
+.footer-logos {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  order: 1;
+}
+
+.footer-logos img:first-child {
+  width: 111px;
+}
+
+.footer-logos img:last-child {
+  width: 174px;
+}
+
+/* 링크 */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 43px;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: -0.4px;
+  order: 2;
+}
+
+.footer-links a {
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #4aa02f;
+}
+
+
+/* =========================================
+   반응형 (rem)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px): 윗줄 로고 + 장식, 아랫줄 링크 */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .footer {
+    padding: 5rem 4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4rem 7rem;
+  }
+
+  .footer-logos {
+    order: 1;
+  }
+
+  .footer-deco {
+    order: 2;
+    /* 로고 오른쪽 (같은 줄) */
+  }
+
+  .footer-links {
+    width: 100%;
+    gap: 1rem 3rem;
+    order: 3;
+    /* 폭 100% → 다음 줄로 내려감 */
+  }
+}
+
+/* 모바일 (767px 이하) */
+@media (max-width: 767px) {
+  .footer {
+    padding: 4rem 2rem;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  .footer-deco,
+  .footer-logos,
+  .footer-links {
+    order: 0;
+  }
+
+  .footer-deco {
+    width: 16rem;
+  }
+
+  .footer-logos {
+    gap: 3rem;
+  }
+
+  .footer-logos img:first-child {
+    width: 6.9rem;
+  }
+
+  .footer-logos img:last-child {
+    width: 10.6rem;
+  }
+
+  .footer-links {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    letter-spacing: -0.03rem;
+    gap: 0.8rem 1.6rem;
+  }
+}

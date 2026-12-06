@@ -38,6 +38,7 @@
   line-height: 72px;
   letter-spacing: 1.7px;
   /* +3% */
+  text-shadow: var(--sd-text);
 }
 
 /* 오버월드 본문 text1 */
@@ -45,9 +46,11 @@
   max-width: 892px;
   font-size: 24px;
   /* PC/text1 */
+  font-weight: 300;
   line-height: 36px;
   letter-spacing: -1.2px;
   /* -5% */
+  text-shadow: var(--sd-text);
 }
 
 
@@ -219,9 +222,10 @@
 
   .overworld-info {
     max-width: 70rem;
-    font-size: 2rem;
-    line-height: 3.2rem;
-    letter-spacing: -0.1rem;
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    letter-spacing: -0.08rem;
+    /* 태블릿 본문 공통 크기 */
   }
 
   .activity {

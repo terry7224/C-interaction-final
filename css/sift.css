@@ -1,0 +1,283 @@
+/* =========================================
+   sift.css : frame8-sift-intro, frame9-sift
+   - PC 값은 피그마 PC 값 × 0.8
+   ========================================= */
+
+
+/* ---------- frame8 시프트 인트로 ---------- */
+.sift-intro {
+  padding: 32px 20px 40px;
+  background-color: #59d9cb;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  /* 픽셀 경계 위치의 기준 */
+  z-index: 5;
+  /* 위아래 섹션보다 위에 그려서 픽셀 경계가 보이게 */
+}
+
+/* 위쪽 픽셀 경계 (엔드 아래쪽에 겹침, 안쪽 그림자는 이미지에 포함) */
+.sift-edge-top {
+  width: 100%;
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+}
+
+/* 아래쪽 픽셀 경계 (시프트 본문 위쪽에 겹침, 아래 그림자는 이미지에 포함) */
+.sift-edge-bottom {
+  width: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+
+/* 새로운 차원 */
+.sift-sub {
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 29px;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+  /* 새로운 차원 전용 연한 그림자 */
+}
+
+/* THE SIFT */
+.sift-title {
+  font-family: var(--font-pixel);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 58px;
+  letter-spacing: 1.4px;
+  text-shadow: var(--sd-text);
+}
+
+
+/* ---------- frame9 시프트 ---------- */
+.sift {
+  padding: 326px 20px 186px;
+  background: linear-gradient(#e896a0 0%, #daa5cb 36%, #cab9fd 73%, #b4f0f5 100%);
+  /* 위에서 아래로 분홍 → 보라 → 하늘색 */
+  color: #000000;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 설명 두 덩어리 */
+.sift-text {
+  display: flex;
+  flex-direction: column;
+  gap: 136px;
+}
+
+.sift-text p,
+.sift-portal p {
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 29px;
+  letter-spacing: -1px;
+}
+
+/* 몹 3개 */
+.sift-mob-list {
+  width: 955px;
+  max-width: 100%;
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sift-mob {
+  width: 231px;
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+}
+
+.sift-mob img {
+  width: 228px;
+  box-shadow: var(--sd-object);
+}
+
+.sift-mob p {
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 29px;
+  letter-spacing: -1px;
+}
+
+/* 차원문 예상 화면 */
+.sift-portal {
+  width: 1195px;
+  max-width: 100%;
+  margin-top: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 46px;
+}
+
+.sift-portal img {
+  width: 100%;
+  box-shadow: var(--sd-object);
+}
+
+/* 픽셀 말풍선 */
+.sift-banner {
+  width: 960px;
+  max-width: 100%;
+  margin-top: 180px;
+  position: relative;
+  /* 글 위치의 기준 */
+}
+
+.sift-banner-bg {
+  width: 100%;
+  opacity: 0.7;
+  /* 말풍선 모양만 70% (글은 그대로) */
+}
+
+.sift-banner-text {
+  width: 100%;
+  font-family: var(--font-pixel);
+  font-size: 37px;
+  line-height: 46px;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  /* 세로 가운데 */
+}
+
+
+/* =========================================
+   반응형 (rem)
+   ========================================= */
+
+/* 태블릿 (768px ~ 1365px) */
+@media (min-width: 768px) and (max-width: 1365px) {
+  .sift {
+    padding: 26rem 4rem 16rem;
+  }
+
+  .sift-text {
+    gap: 8rem;
+  }
+
+  .sift-text p,
+  .sift-portal p,
+  .sift-mob p {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    letter-spacing: -0.08rem;
+    /* 태블릿 본문 공통 크기 */
+  }
+
+  .sift-mob-list {
+    width: 70rem;
+    margin-top: 12rem;
+  }
+
+  .sift-mob {
+    width: 20rem;
+    gap: 3rem;
+  }
+
+  .sift-mob img {
+    width: 100%;
+  }
+
+  .sift-portal,
+  .sift-banner {
+    margin-top: 12rem;
+  }
+
+  .sift-portal {
+    width: 90%;
+  }
+
+  .sift-banner {
+    width: 70rem;
+  }
+
+  .sift-banner-text {
+    font-size: 3rem;
+    line-height: 3.8rem;
+  }
+}
+
+/* 모바일 (767px 이하, 피그마 MO 값 ÷ 10) */
+@media (max-width: 767px) {
+  .sift-intro {
+    padding: 2.8rem 2rem;
+    gap: 1rem;
+  }
+
+  .sift-sub {
+    font-size: 1.4rem;
+    line-height: 1.8rem;
+    letter-spacing: -0.04rem;
+  }
+
+  .sift-title {
+    font-size: 2.4rem;
+    line-height: 2.8rem;
+    letter-spacing: 0.05rem;
+  }
+
+  .sift {
+    padding: 12.6rem 2rem 9.4rem;
+  }
+
+  .sift-text {
+    gap: 8rem;
+  }
+
+  .sift-text p,
+  .sift-portal p,
+  .sift-mob p {
+    font-size: 1.4rem;
+    line-height: 1.8rem;
+    letter-spacing: -0.07rem;
+    /* 모바일 본문 공통 크기 (오버월드와 같음) */
+  }
+
+  /* 몹 3개를 세로로 */
+  .sift-mob-list {
+    width: 11.3rem;
+    margin-top: 9rem;
+    flex-direction: column;
+    gap: 4.7rem;
+  }
+
+  .sift-mob {
+    width: 100%;
+    gap: 2.6rem;
+  }
+
+  .sift-mob img {
+    width: 100%;
+  }
+
+  .sift-portal {
+    width: 100%;
+    margin-top: 9rem;
+    gap: 1.7rem;
+  }
+
+  .sift-banner {
+    width: 100%;
+    margin-top: 9rem;
+  }
+
+  .sift-banner-text {
+    font-size: 1.6rem;
+    line-height: 2rem;
+  }
+}

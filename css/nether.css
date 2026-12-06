@@ -105,12 +105,15 @@
   font-weight: 400;
   line-height: 58px;
   letter-spacing: 1.4px;
+  text-shadow: var(--sd-text);
 }
 
 .nether-desc {
   font-size: 19px;
+  font-weight: 300;
   line-height: 29px;
   letter-spacing: -1px;
+  text-shadow: var(--sd-text);
 }
 
 
@@ -120,8 +123,10 @@
   margin: 298px 0 0 48px;
   color: #ffffff;
   font-size: 19px;
+  font-weight: 300;
   line-height: 29px;
   letter-spacing: -1px;
+  text-shadow: var(--sd-text);
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -160,7 +165,8 @@
 /* 태블릿 (768px ~ 1365px): 소개 글 → 사진 상자 순서로 세로로 쌓기 */
 @media (min-width: 768px) and (max-width: 1365px) {
   .nether {
-    padding: 28rem 0 30rem;
+    padding: 28rem 0 36rem;
+    /* 아래 30rem → 36rem: 엔드 포털 시작을 아래로 내림 */
   }
 
   .nether-top {
@@ -180,19 +186,28 @@
     max-width: 100%;
   }
 
+  .nether-desc {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    letter-spacing: -0.08rem;
+    /* 태블릿 본문 공통 크기 */
+  }
+
   .nether-bottom {
     width: 70rem;
     max-width: 90%;
     margin: 18rem auto 0;
-    font-size: 1.8rem;
-    line-height: 2.8rem;
-    letter-spacing: -0.09rem;
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    letter-spacing: -0.08rem;
+    /* 태블릿 본문 공통 크기 */
     gap: 10rem;
   }
 
   .nether-fortress {
     width: 60rem;
-    bottom: 0;
+    bottom: 6rem;
+    /* 늘어난 여백만큼 요새도 올려서 아래가 가려지지 않게 */
   }
 }
 
@@ -200,8 +215,9 @@
 @media (max-width: 767px) {
   .nether {
     margin-top: -9rem;
-    padding: 22rem 0 26rem;
-    /* 아래 여백을 6rem 줄여서, 글을 내린 만큼 요새 위치는 그대로 */
+    padding: 22rem 0 6rem;
+    /* 아래 6rem: 엔드 포털 시작을 아래로 내림 */
+    /* 아래 여백 없음: 요새 이미지가 섹션 맨 아래를 채움 */
   }
 
   .nether-top {
@@ -257,9 +273,10 @@
   }
 
   .nether-desc {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     line-height: 1.8rem;
-    letter-spacing: -0.05rem;
+    letter-spacing: -0.07rem;
+    /* 모바일 본문 공통 크기 (오버월드와 같음) */
   }
 
   /* 아래 설명 */
@@ -268,18 +285,25 @@
     margin: 13.8rem 0 0;
     /* 사진 상자와 글 사이 여백 (6rem 더 내림) */
     padding: 0 2rem;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     line-height: 1.8rem;
-    letter-spacing: -0.05rem;
+    letter-spacing: -0.07rem;
+    /* 모바일 본문 공통 크기 (오버월드와 같음) */
     gap: 7.9rem;
   }
 
   /* 요새: 크게 키워서 아래쪽에 */
+  /* 요새: 설명 글 바로 아래에서 시작해서 아래쪽으로 커짐 */
   .nether-fortress {
     width: 110%;
     max-width: none;
+    margin-top: -6rem;
+    /* 두 번째 설명 글 아래쪽에 살짝 겹치게 */
+    display: block;
+    position: relative;
+    /* 글 흐름을 따라 놓임 → 위쪽 시작점이 고정되고 아래로 커짐 */
     right: auto;
+    bottom: auto;
     left: -10%;
-    bottom: 0;
   }
 }

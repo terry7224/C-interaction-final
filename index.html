@@ -18,6 +18,10 @@
   <link rel="stylesheet" href="css/intro.css"> <!-- 인트로 이미지 + 소개 문구 -->
   <link rel="stylesheet" href="css/overworld.css"> <!-- 오버월드 + 할 수 있는 일 -->
   <link rel="stylesheet" href="css/nether.css"> <!-- 네더 -->
+  <link rel="stylesheet" href="css/end.css"> <!-- 엔드 -->
+  <link rel="stylesheet" href="css/sift.css"> <!-- 시프트 -->
+  <link rel="stylesheet" href="css/shopping.css"> <!-- 구매하기 -->
+  <link rel="stylesheet" href="css/footer.css"> <!-- 푸터 -->
 </head>
 
 <body>
@@ -198,12 +202,134 @@
       <img src="images/nether/nether-fortress.webp" alt="네더 요새" class="nether-fortress">
     </section>
 
-    <!-- frame6~7 엔드 -->
-    <!-- frame8~9 시프트 -->
-    <!-- frame10 구매하기 -->
+    <!-- ======================== frame6 엔드 인트로 (포털 경계) ================== -->
+    <section class="end-intro">
+      <img src="images/end/end-portal.webp" alt="엔드 포털 경계">
+    </section>
+
+    <!-- ======================== frame7 엔드 ================== -->
+    <section class="end">
+      <!-- 보라색 빛 (방사형 그라데이션 원 2개) -->
+      <div class="end-glow end-glow1"></div>
+      <div class="end-glow end-glow2"></div>
+
+      <!-- 엔드 섬 2개 (섬 + 사진) -->
+      <img src="images/end/island-right.webp" alt="엔드 드래곤이 있는 중앙 섬" class="island island-right">
+      <img src="images/end/island-left.webp" alt="엔드 시티가 있는 엔드 섬" class="island island-left">
+
+      <div class="end-text end-text1">
+        <h2 class="end-title">THE END</h2>
+        <p>엔드는 오버월드 지하의 근거지에 생성되는 엔드 차원문에 엔더의 눈을 모두 꽂으면 생기는 엔드 포탈을 타고 갈 수 있습니다. 엔드 포탈은 생성된 월드에 하나 밖에 없으며 따로 만들 수 없습니다.</p>
+      </div>
+
+      <p class="end-text end-text2">엔드에 처음 도달하면 중앙 섬 근처에 무작위로 스폰되며, 플레이어가 엔드에 생성되면 중앙 섬에는 보스 몹인 엔드 드래곤이 생성됩니다. 엔드 드래곤을 잡으면 오버월드로 갈 수 있는 차원문이 새롭게 열리고, 그 차원문을 처음 탈 때 게임의 엔딩이 보입니다.</p>
+
+      <p class="end-text end-text3">엔딩을 다 보면 오버월드의 마지막 리스폰 지점으로 스폰되며 이후에 엔드로 가면 관문을 통해 중앙섬 외의 많은 엔드 섬을 탐험할 수 있습니다. 엔드는 다른 차원과 달리 바닥에 기반암이 없어 공허로 떨어져 죽을 수 있기 때문에 조심하며 섬과 섬을 이어 지나갈 수 있습니다.</p>
+
+      <p class="end-text end-text4">엔드 섬에는 엔드 시티나 엔드 함선과 같은 구조물이 생성되기도 하며 엔더맨이 많이 스폰됩니다. 엔드 시티와 함선에는 셜커나 겉날개가 있고, 이렇게 엔드에서만 얻을 수 있는 아이템을 위해 많은 플레이어가 공허를 돌아다닙니다.</p>
+    </section>
+
+    <!-- ======================== frame8 시프트 인트로 ================== -->
+    <section class="sift-intro">
+      <img src="images/sift/ef-portal-sift-top.webp" alt="위쪽 픽셀 경계" class="sift-edge-top">
+      <img src="images/sift/ef-portal-sift-btm.webp" alt="아래쪽 픽셀 경계" class="sift-edge-bottom">
+      <p class="sift-sub">새로운 차원</p>
+      <h2 class="sift-title">THE SIFT</h2>
+    </section>
+
+    <!-- ======================== frame9 시프트 ================== -->
+    <section class="sift">
+      <div class="sift-text">
+        <p>
+          시프트는 마지막 차원 업데이트 이후<br>
+          약 14년만에 새롭게 추가되는 차원입니다.<br>
+          2027년 출시 예정이고 많은 플레이어의 추측 속에서 개발이 진행되고 있습니다.
+        </p>
+        <p>
+          고대 도시를 통해 들어갈 수 있는 시프트의 모습은 일부만 공개되었고<br>
+          새로운 몹과 자연 환경이 많이 보입니다.<br>
+          일부를 들여다보면 전반적인 모습이 예상되기도 하는데,<br>
+          지금까지 공개된 모습은 이정도입니다. 여러분도 새 차원을 기대해보세요.
+        </p>
+      </div>
+
+      <!-- 새로운 몹 3개 -->
+      <ul class="sift-mob-list">
+          <li class="sift-mob">
+            <img src="images/sift/mob-blub.webp" alt="블럽">
+            <p>블럽 (Blub)</p>
+          </li>
+          <li class="sift-mob">
+            <img src="images/sift/mob-ichor.webp" alt="이코르">
+            <p>이코르 (Ichor)</p>
+          </li>
+          <li class="sift-mob">
+            <img src="images/sift/mob-singer.webp" alt="싱어">
+            <p>싱어 (Singer)</p>
+          </li>
+      </ul>
+
+      <!-- 차원문 예상 화면 -->
+      <div class="sift-portal">
+        <img src="images/sift/sift-portal.webp" alt="시프트 차원문 예상 화면">
+        <p>
+          시프트로 들어가는 차원문의 예상 화면입니다.<br>
+          다양한 지형과 새로운 식생 등 여러 정보는 공식 방송을 통해 업데이트 됩니다.
+        </p>
+      </div>
+
+      <!-- 픽셀 말풍선 -->
+      <div class="sift-banner">
+        <img src="images/sift/ef-portal-sift.webp" alt="픽셀 말풍선" class="sift-banner-bg">
+        <p class="sift-banner-text">시프트의 출시를 기대해 주세요!</p>
+      </div>
+    </section>
+
+    <!-- ======================== frame10 구매하기 ================== -->
+    <section class="shopping">
+      <h2 class="shopping-title">구매하기</h2>
+
+      <div class="shopping-box">
+        <!-- 게임 표지 카드 -->
+        <div class="game-card">
+          <img src="images/shopping/game-cover.webp" alt="마인크래프트 자바 앤 베드락 표지">
+          <p>
+            Sandbox Survival, Adventure<br>
+            Single-player + Multiplayer
+          </p>
+        </div>
+
+        <!-- 게임 설명 + 버튼 -->
+        <div class="game-info">
+          <h3>MINECRAFT</h3>
+          <p>궁극의 샌드박스 어드벤처 게임을 통해 상상할 수 있는 모든 것을 만들고, 오싹한 미스터리를 파헤치고, 어두운 밤에 살아남으세요. Minecraft에서는 매번 새로운 플레이가 펼쳐지며, 어디를 가든 기억에 남을 모험들이 기다립니다. 한 번에 블록 하나씩, 원하는 대로 만들며 무한한 세계를 탐험하세요.</p>
+          <a href="https://www.minecraft.net/ko-kr" target="_blank" class="buy-btn">
+            플랫폼 고르기 <img src="images/icons/arrow-right.svg" alt="오른쪽 화살표">
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <!-- frame11 푸터 -->
+  <!-- ======================== frame11 푸터 ================== -->
+  <footer class="footer">
+    <img src="images/footer/footer-deco.webp" alt="스티브, 알렉스, 크리퍼" class="footer-deco">
+
+    <div class="footer-logos">
+      <img src="images/footer/mojang.webp" alt="모장 스튜디오 로고">
+      <img src="images/footer/xbox.webp" alt="엑스박스 게임 스튜디오 로고">
+    </div>
+
+    <ul class="footer-links">
+      <li><a href="#">개인 정보 보호 및 쿠키</a></li>
+      <li><a href="#">소비자 건강 개인 정보</a></li>
+      <li><a href="#">사용 약관</a></li>
+      <li><a href="#">상표</a></li>
+      <li><a href="#">광고 정보</a></li>
+      <li>© 2026 Microsoft</li>
+    </ul>
+  </footer>
 
 </body>
 
